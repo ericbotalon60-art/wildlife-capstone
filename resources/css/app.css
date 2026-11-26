@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme { --font-sans: Arial, ui-sans-serif, system-ui, sans-serif; }
+
+@layer base { body { @apply bg-[#f7f7f2] text-[#15352f] antialiased; } }
+
+.banner-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 992 / 311;
+    object-fit: cover;
+}
+
+@layer components {
+    .shell { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+    .card { @apply rounded-3xl border border-[#dce8df] bg-white shadow-[0_10px_30px_rgba(19,53,45,.06)]; }
+    .pill { @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-bold tracking-wide; }
+    .nav-link { @apply rounded-full px-4 py-2 text-sm font-semibold text-[#45655d] transition hover:bg-[#e7f1e9] hover:text-[#15352f]; }
+    .primary-button { @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#156f55] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#156f55]/20 transition hover:-translate-y-0.5 hover:bg-[#0d5d45]; }
+    .ghost-button { @apply inline-flex items-center justify-center gap-2 rounded-full border border-[#b8cfc2] bg-white px-5 py-3 text-sm font-bold text-[#155d48] transition hover:bg-[#edf6ef]; }
+    .map-grid { background-color: #dcebe2; background-image: linear-gradient(#c4dccd 1px, transparent 1px), linear-gradient(90deg, #c4dccd 1px, transparent 1px); background-size: 34px 34px; }
+}
