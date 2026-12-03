@@ -24,8 +24,7 @@
                 @enderror
                 <button class="primary-button mt-2 w-full" type="submit">Sign in to dashboard →</button>
             </form>
-            <p class="mt-6 rounded-xl bg-[#fff8e8] p-3 text-xs leading-5 text-[#77551b]">For the local demo, use the
-                administrator account created during setup. Change its password before deploying.</p>
+            <p class="mt-6 rounded-xl bg-[#fff8e8] p-3 text-xs leading-5 text-[#77551b]"></p>
         </div>
     </section>
 </x-layouts.app>

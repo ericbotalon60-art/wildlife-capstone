@@ -1,8 +1,8 @@
 <x-layouts.app title="Welcome · Albay Park & Wildlife">
     <section class="shell py-8 sm:py-14">
         <div class="relative overflow-hidden rounded-[2rem] shadow-[0_16px_34px_rgba(19,53,45,.16)]">
-            <img class="banner-image" src="{{ asset('images/wildlife.png') }}"
-                alt="Albay Park and Wildlife entrance gate">
+          <div style="background-image: url('/images/wildlife.png'); height: 420px; background-size: cover; background-position: center; border-radius: 2rem;"></div>
+               
             <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#15352f]/90 via-[#15352f]/55 to-transparent px-6 py-6 text-white sm:px-12 sm:py-9">
                 <div class="max-w-xl">
                     <span class="pill bg-[#d9f3bd] text-[#225137]">● PARK IS OPEN TODAY</span>

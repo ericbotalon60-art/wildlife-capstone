@@ -11,6 +11,7 @@ use App\Models\Species;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -23,7 +24,7 @@ class DatabaseSeeder extends Seeder
     {
         User::query()->firstOrCreate(
             ['email' => 'admin@albaypark.test'],
-            ['name' => 'Park Administrator', 'password' => 'ChangeMe!2026', 'role' => 'admin', 'is_active' => true],
+            ['name' => 'Park Administrator', 'password' => Hash::make('AlbayPark-2026-Strong!'), 'role' => 'admin', 'is_active' => true],
         );
 
         $pois = [
